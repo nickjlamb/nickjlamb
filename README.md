@@ -31,7 +31,7 @@ RSI Loop and LitRAG are concept implementations — pin only if a slot is free.
 | Tool | What it does | Adoption |
 |------|--------------|----------|
 | **[OpenGATE](https://github.com/nickjlamb/opengate)** | Deterministic grounding verification with no LLM judge. Runs as a CI release gate on the tools below | [![opengate downloads](https://img.shields.io/npm/dm/%40pharmatools%2Fopengate?color=cb3837&label=npm)](https://www.npmjs.com/package/@pharmatools/opengate) |
-| **[PubCrawl](https://github.com/nickjlamb/pubcrawl)** | MCP server for PubMed, Europe PMC, ClinicalTrials.gov and US/UK drug labels (14 tools) | [![pubcrawl downloads](https://img.shields.io/npm/dm/%40pharmatools%2Fpubcrawl?color=cb3837&label=npm)](https://www.npmjs.com/package/@pharmatools/pubcrawl) |
+| **[PubCrawl](https://github.com/nickjlamb/pubcrawl)** | MCP server for PubMed, Europe PMC, ClinicalTrials.gov and US/UK drug labels (15 tools) | [![pubcrawl downloads](https://img.shields.io/npm/dm/%40pharmatools%2Fpubcrawl?color=cb3837&label=npm)](https://www.npmjs.com/package/@pharmatools/pubcrawl) |
 | **[Redacta](https://github.com/nickjlamb/redacta)** | De-identifies clinical text before it reaches an AI, then re-identifies locally. Nine surfaces, including a self-hosted Kubernetes service | [![redacta downloads](https://img.shields.io/npm/dm/%40pharmatools%2Fredacta?color=cb3837&label=npm)](https://www.npmjs.com/package/@pharmatools/redacta) |
 | **[StudyDiff](https://github.com/nickjlamb/studydiff)** | Explains why two studies disagree, grounding every statement in the source ([live demo](https://studydiff.pharmatools.ai)) | [![studydiff downloads](https://img.shields.io/npm/dm/studydiff-mcp?color=cb3837&label=npm)](https://www.npmjs.com/package/studydiff-mcp) |
 
